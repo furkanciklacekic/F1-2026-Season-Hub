@@ -1,8 +1,8 @@
 // Generated automatically by scripts/update.mjs — do not edit by hand.
 window.F1DATA = {
   "season": 2026,
-  "standingsRound": 20,
-  "profilesRound": 20,
+  "standingsRound": 21,
+  "profilesRound": 21,
   "races": [
     {
       "n": 1,
@@ -1676,6 +1676,30 @@ window.F1DATA = {
         [ "Race", "2026-11-22T04:00:00Z" ]
       ],
       "sprint": false,
+      "qualifying": [
+        { "pos": "1", "id": "antonelli", "name": "Kimi Antonelli", "team": "mercedes", "q1": "1:34.684", "q2": "1:35.086", "q3": "1:33.893" },
+        { "pos": "2", "id": "max_verstappen", "name": "Max Verstappen", "team": "redbull", "q1": "1:35.264", "q2": "1:34.394", "q3": "1:34.151" },
+        { "pos": "3", "id": "russell", "name": "George Russell", "team": "mercedes", "q1": "1:34.664", "q2": "1:34.617", "q3": "1:34.224" },
+        { "pos": "4", "id": "norris", "name": "Lando Norris", "team": "mclaren", "q1": "1:35.109", "q2": "1:34.766", "q3": "1:34.244" },
+        { "pos": "5", "id": "hadjar", "name": "Isack Hadjar", "team": "redbull", "q1": "1:35.413", "q2": "1:35.064", "q3": "1:34.592" },
+        { "pos": "6", "id": "arvid_lindblad", "name": "Arvid Lindblad", "team": "racingbulls", "q1": "1:35.456", "q2": "1:34.963", "q3": "1:34.668" },
+        { "pos": "7", "id": "piastri", "name": "Oscar Piastri", "team": "mclaren", "q1": "1:35.491", "q2": "1:34.763", "q3": "1:34.899" },
+        { "pos": "8", "id": "lawson", "name": "Liam Lawson", "team": "racingbulls", "q1": "1:35.489", "q2": "1:35.048", "q3": "1:35.090" },
+        { "pos": "9", "id": "gasly", "name": "Pierre Gasly", "team": "alpine", "q1": "1:35.718", "q2": "1:34.559", "q3": "1:35.105" },
+        { "pos": "10", "id": "colapinto", "name": "Franco Colapinto", "team": "alpine", "q1": "1:35.930", "q2": "1:34.982", "q3": "1:35.314" },
+        { "pos": "11", "id": "leclerc", "name": "Charles Leclerc", "team": "ferrari", "q1": "1:35.040", "q2": "1:35.197" },
+        { "pos": "12", "id": "hamilton", "name": "Lewis Hamilton", "team": "ferrari", "q1": "1:35.743", "q2": "1:35.253" },
+        { "pos": "13", "id": "hulkenberg", "name": "Nico Hülkenberg", "team": "audi", "q1": "1:35.710", "q2": "1:35.460" },
+        { "pos": "14", "id": "sainz", "name": "Carlos Sainz", "team": "williams", "q1": "1:35.588", "q2": "1:35.641" },
+        { "pos": "15", "id": "bortoleto", "name": "Gabriel Bortoleto", "team": "audi", "q1": "1:36.149", "q2": "1:35.993" },
+        { "pos": "16", "id": "albon", "name": "Alexander Albon", "team": "williams", "q1": "1:35.856", "q2": "1:36.125" },
+        { "pos": "17", "id": "rafael_camara", "name": "Rafael Camara", "team": "haas", "q1": "1:36.220" },
+        { "pos": "18", "id": "perez", "name": "Sergio Pérez", "team": "cadillac", "q1": "1:37.383" },
+        { "pos": "19", "id": "alonso", "name": "Fernando Alonso", "team": "astonmartin", "q1": "1:37.400" },
+        { "pos": "20", "id": "stroll", "name": "Lance Stroll", "team": "astonmartin", "q1": "1:37.550" },
+        { "pos": "21", "id": "bottas", "name": "Valtteri Bottas", "team": "cadillac", "q1": "1:37.601" },
+        { "pos": "22", "id": "bearman", "name": "Oliver Bearman", "team": "haas", "q1": "1:48.005" }
+      ],
       "track": {
         "url": "https://www.formula1.com/en/racing/2026/las-vegas",
         "map": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklasvegasdetailed.webp",
@@ -1814,7 +1838,7 @@ window.F1DATA = {
           [ "Grand Prix Points", "259" ],
           [ "Grand Prix Wins", "3" ],
           [ "Grand Prix Podiums", "12" ],
-          [ "Grand Prix Poles", "2" ],
+          [ "Grand Prix Poles", "3" ],
           [ "Grand Prix Top 10s", "16" ],
           [ "DHL Fastest Laps", "2" ],
           [ "DNFs", "4" ],
