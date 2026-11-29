@@ -1,8 +1,8 @@
 // Generated automatically by scripts/update.mjs — do not edit by hand.
 window.F1DATA = {
   "season": 2026,
-  "standingsRound": 21,
-  "profilesRound": 21,
+  "standingsRound": 22,
+  "profilesRound": 22,
   "races": [
     {
       "n": 1,
@@ -1752,6 +1752,30 @@ window.F1DATA = {
         [ "Race", "2026-11-29T16:00:00Z" ]
       ],
       "sprint": false,
+      "qualifying": [
+        { "pos": "1", "id": "russell", "name": "George Russell", "team": "mercedes" },
+        { "pos": "2", "id": "antonelli", "name": "Kimi Antonelli", "team": "mercedes" },
+        { "pos": "3", "id": "norris", "name": "Lando Norris", "team": "mclaren" },
+        { "pos": "4", "id": "piastri", "name": "Oscar Piastri", "team": "mclaren" },
+        { "pos": "5", "id": "hadjar", "name": "Isack Hadjar", "team": "redbull" },
+        { "pos": "6", "id": "max_verstappen", "name": "Max Verstappen", "team": "redbull" },
+        { "pos": "7", "id": "leclerc", "name": "Charles Leclerc", "team": "ferrari" },
+        { "pos": "8", "id": "arvid_lindblad", "name": "Arvid Lindblad", "team": "racingbulls" },
+        { "pos": "9", "id": "hamilton", "name": "Lewis Hamilton", "team": "ferrari" },
+        { "pos": "10", "id": "lawson", "name": "Liam Lawson", "team": "racingbulls" },
+        { "pos": "11", "id": "bearman", "name": "Oliver Bearman", "team": "haas" },
+        { "pos": "12", "id": "gasly", "name": "Pierre Gasly", "team": "alpine" },
+        { "pos": "13", "id": "bortoleto", "name": "Gabriel Bortoleto", "team": "audi" },
+        { "pos": "14", "id": "colapinto", "name": "Franco Colapinto", "team": "alpine" },
+        { "pos": "15", "id": "rafael_camara", "name": "Rafael Camara", "team": "haas" },
+        { "pos": "16", "id": "hulkenberg", "name": "Nico Hülkenberg", "team": "audi" },
+        { "pos": "17", "id": "sainz", "name": "Carlos Sainz", "team": "williams" },
+        { "pos": "18", "id": "albon", "name": "Alexander Albon", "team": "williams" },
+        { "pos": "19", "id": "alonso", "name": "Fernando Alonso", "team": "astonmartin" },
+        { "pos": "20", "id": "stroll", "name": "Lance Stroll", "team": "astonmartin" },
+        { "pos": "21", "id": "bottas", "name": "Valtteri Bottas", "team": "cadillac" },
+        { "pos": "22", "id": "perez", "name": "Sergio Pérez", "team": "cadillac" }
+      ],
       "track": {
         "url": "https://www.formula1.com/en/racing/2026/qatar",
         "map": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026tracklusaildetailed.webp",
@@ -1816,13 +1840,13 @@ window.F1DATA = {
         "url": "https://www.formula1.com/en/drivers/kimi-antonelli",
         "season": [
           [ "Season Position", "1st" ],
-          [ "Season Points", "390" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "359" ],
+          [ "Season Points", "402" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "371" ],
           [ "Grand Prix Wins", "9" ],
           [ "Grand Prix Podiums", "16" ],
           [ "Grand Prix Poles", "7" ],
-          [ "Grand Prix Top 10s", "18" ],
+          [ "Grand Prix Top 10s", "19" ],
           [ "DHL Fastest Laps", "8" ],
           [ "DNFs", "1" ],
           [ "Sprint Races", "6" ],
@@ -1833,8 +1857,8 @@ window.F1DATA = {
           [ "Sprint Top 10s", "6" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "44" ],
-          [ "Career Points", "540" ],
+          [ "Grands Prix Entered", "45" ],
+          [ "Career Points", "552" ],
           [ "Highest Race Finish", "1 (x9)" ],
           [ "Podiums", "19" ],
           [ "Highest Grid Position", "1 (x7)" ],
@@ -1860,13 +1884,13 @@ window.F1DATA = {
         "url": "https://www.formula1.com/en/drivers/max-verstappen",
         "season": [
           [ "Season Position", "2nd" ],
-          [ "Season Points", "279" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "259" ],
-          [ "Grand Prix Wins", "3" ],
-          [ "Grand Prix Podiums", "12" ],
+          [ "Season Points", "304" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "284" ],
+          [ "Grand Prix Wins", "4" ],
+          [ "Grand Prix Podiums", "13" ],
           [ "Grand Prix Poles", "3" ],
-          [ "Grand Prix Top 10s", "16" ],
+          [ "Grand Prix Top 10s", "17" ],
           [ "DHL Fastest Laps", "2" ],
           [ "DNFs", "4" ],
           [ "Sprint Races", "6" ],
@@ -1877,12 +1901,12 @@ window.F1DATA = {
           [ "Sprint Top 10s", "6" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "253" ],
-          [ "Career Points", "3723.5" ],
-          [ "Highest Race Finish", "1 (x74)" ],
-          [ "Podiums", "139" ],
-          [ "Highest Grid Position", "1 (x50)" ],
-          [ "Pole Positions", "50" ],
+          [ "Grands Prix Entered", "254" ],
+          [ "Career Points", "3748.5" ],
+          [ "Highest Race Finish", "1 (x75)" ],
+          [ "Podiums", "140" ],
+          [ "Highest Grid Position", "1 (x51)" ],
+          [ "Pole Positions", "51" ],
           [ "World Championships", "4" ],
           [ "DNFs", "37" ]
         ],
@@ -1903,14 +1927,14 @@ window.F1DATA = {
       "profile": {
         "url": "https://www.formula1.com/en/drivers/lewis-hamilton",
         "season": [
-          [ "Season Position", "4th" ],
-          [ "Season Points", "261" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "234" ],
+          [ "Season Position", "3rd" ],
+          [ "Season Points", "267" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "240" ],
           [ "Grand Prix Wins", "1" ],
           [ "Grand Prix Podiums", "7" ],
           [ "Grand Prix Poles", "1" ],
-          [ "Grand Prix Top 10s", "19" ],
+          [ "Grand Prix Top 10s", "20" ],
           [ "DHL Fastest Laps", "2" ],
           [ "DNFs", "1" ],
           [ "Sprint Races", "6" ],
@@ -1921,8 +1945,8 @@ window.F1DATA = {
           [ "Sprint Top 10s", "6" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "400" ],
-          [ "Career Points", "5279.5" ],
+          [ "Grands Prix Entered", "401" ],
+          [ "Career Points", "5285.5" ],
           [ "Highest Race Finish", "1 (x106)" ],
           [ "Podiums", "209" ],
           [ "Highest Grid Position", "1 (x105)" ],
@@ -1947,14 +1971,14 @@ window.F1DATA = {
       "profile": {
         "url": "https://www.formula1.com/en/drivers/george-russell",
         "season": [
-          [ "Season Position", "3rd" ],
-          [ "Season Points", "262" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "228" ],
+          [ "Season Position", "4th" ],
+          [ "Season Points", "264" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "230" ],
           [ "Grand Prix Wins", "3" ],
           [ "Grand Prix Podiums", "8" ],
-          [ "Grand Prix Poles", "5" ],
-          [ "Grand Prix Top 10s", "16" ],
+          [ "Grand Prix Poles", "6" ],
+          [ "Grand Prix Top 10s", "17" ],
           [ "DHL Fastest Laps", "2" ],
           [ "DNFs", "3" ],
           [ "Sprint Races", "6" ],
@@ -1965,8 +1989,8 @@ window.F1DATA = {
           [ "Sprint Top 10s", "5" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "172" ],
-          [ "Career Points", "1295" ],
+          [ "Grands Prix Entered", "173" ],
+          [ "Career Points", "1297" ],
           [ "Highest Race Finish", "1 (x8)" ],
           [ "Podiums", "32" ],
           [ "Highest Grid Position", "1 (x13)" ],
@@ -1991,14 +2015,14 @@ window.F1DATA = {
       "profile": {
         "url": "https://www.formula1.com/en/drivers/lando-norris",
         "season": [
-          [ "Season Position", "6th" ],
-          [ "Season Points", "246" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "213" ],
+          [ "Season Position", "5th" ],
+          [ "Season Points", "264" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "231" ],
           [ "Grand Prix Wins", "3" ],
-          [ "Grand Prix Podiums", "6" ],
+          [ "Grand Prix Podiums", "7" ],
           [ "Grand Prix Poles", "4" ],
-          [ "Grand Prix Top 10s", "16" ],
+          [ "Grand Prix Top 10s", "17" ],
           [ "DHL Fastest Laps", "2" ],
           [ "DNFs", "3" ],
           [ "Sprint Races", "6" ],
@@ -2009,10 +2033,10 @@ window.F1DATA = {
           [ "Sprint Top 10s", "6" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "171" ],
-          [ "Career Points", "1676" ],
+          [ "Grands Prix Entered", "172" ],
+          [ "Career Points", "1694" ],
           [ "Highest Race Finish", "1 (x14)" ],
-          [ "Podiums", "50" ],
+          [ "Podiums", "51" ],
           [ "Highest Grid Position", "1 (x20)" ],
           [ "Pole Positions", "20" ],
           [ "World Championships", "1" ],
@@ -2035,14 +2059,14 @@ window.F1DATA = {
       "profile": {
         "url": "https://www.formula1.com/en/drivers/charles-leclerc",
         "season": [
-          [ "Season Position", "5th" ],
-          [ "Season Points", "249" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "215" ],
+          [ "Season Position", "6th" ],
+          [ "Season Points", "250" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "216" ],
           [ "Grand Prix Wins", "1" ],
           [ "Grand Prix Podiums", "6" ],
           [ "Grand Prix Poles", "0" ],
-          [ "Grand Prix Top 10s", "17" ],
+          [ "Grand Prix Top 10s", "18" ],
           [ "DHL Fastest Laps", "4" ],
           [ "DNFs", "3" ],
           [ "Sprint Races", "6" ],
@@ -2053,8 +2077,8 @@ window.F1DATA = {
           [ "Sprint Top 10s", "6" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "191" ],
-          [ "Career Points", "1921" ],
+          [ "Grands Prix Entered", "192" ],
+          [ "Career Points", "1922" ],
           [ "Highest Race Finish", "1 (x9)" ],
           [ "Podiums", "56" ],
           [ "Highest Grid Position", "1 (x27)" ],
@@ -2080,13 +2104,13 @@ window.F1DATA = {
         "url": "https://www.formula1.com/en/drivers/oscar-piastri",
         "season": [
           [ "Season Position", "7th" ],
-          [ "Season Points", "152" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "131" ],
+          [ "Season Points", "167" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "146" ],
           [ "Grand Prix Wins", "0" ],
-          [ "Grand Prix Podiums", "2" ],
+          [ "Grand Prix Podiums", "3" ],
           [ "Grand Prix Poles", "0" ],
-          [ "Grand Prix Top 10s", "13" ],
+          [ "Grand Prix Top 10s", "14" ],
           [ "DHL Fastest Laps", "0" ],
           [ "DNFs", "1" ],
           [ "Sprint Races", "6" ],
@@ -2097,10 +2121,10 @@ window.F1DATA = {
           [ "Sprint Top 10s", "5" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "88" ],
-          [ "Career Points", "951" ],
+          [ "Grands Prix Entered", "89" ],
+          [ "Career Points", "966" ],
           [ "Highest Race Finish", "1 (x9)" ],
-          [ "Podiums", "28" ],
+          [ "Podiums", "29" ],
           [ "Highest Grid Position", "1 (x6)" ],
           [ "Pole Positions", "6" ],
           [ "World Championships", "0" ],
@@ -2125,7 +2149,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "8th" ],
           [ "Season Points", "122" ],
-          [ "Grand Prix Races", "17" ],
+          [ "Grand Prix Races", "18" ],
           [ "Grand Prix Points", "122" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "3" ],
@@ -2141,7 +2165,7 @@ window.F1DATA = {
           [ "Sprint Top 10s", "2" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "40" ],
+          [ "Grands Prix Entered", "41" ],
           [ "Career Points", "173" ],
           [ "Highest Race Finish", "3 (x4)" ],
           [ "Podiums", "4" ],
@@ -2169,13 +2193,13 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "9th" ],
           [ "Season Points", "89" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "82" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
           [ "Grand Prix Poles", "0" ],
           [ "Grand Prix Top 10s", "15" ],
-          [ "DHL Fastest Laps", "0" ],
+          [ "DHL Fastest Laps", "1" ],
           [ "DNFs", "1" ],
           [ "Sprint Races", "6" ],
           [ "Sprint Points", "7" ],
@@ -2185,7 +2209,7 @@ window.F1DATA = {
           [ "Sprint Top 10s", "3" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "55" ],
+          [ "Grands Prix Entered", "56" ],
           [ "Career Points", "133" ],
           [ "Highest Race Finish", "5 (x2)" ],
           [ "Podiums", "0" ],
@@ -2212,13 +2236,13 @@ window.F1DATA = {
         "url": "https://www.formula1.com/en/drivers/pierre-gasly",
         "season": [
           [ "Season Position", "10th" ],
-          [ "Season Points", "42" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "40" ],
+          [ "Season Points", "52" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "50" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
           [ "Grand Prix Poles", "1" ],
-          [ "Grand Prix Top 10s", "10" ],
+          [ "Grand Prix Top 10s", "11" ],
           [ "DHL Fastest Laps", "0" ],
           [ "DNFs", "2" ],
           [ "Sprint Races", "6" ],
@@ -2229,8 +2253,8 @@ window.F1DATA = {
           [ "Sprint Top 10s", "3" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "197" ],
-          [ "Career Points", "500" ],
+          [ "Grands Prix Entered", "198" ],
+          [ "Career Points", "510" ],
           [ "Highest Race Finish", "1 (x1)" ],
           [ "Podiums", "5" ],
           [ "Highest Grid Position", "1 (x1)" ],
@@ -2257,14 +2281,14 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "11th" ],
           [ "Season Points", "38" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "37" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
           [ "Grand Prix Poles", "0" ],
           [ "Grand Prix Top 10s", "11" ],
           [ "DHL Fastest Laps", "0" ],
-          [ "DNFs", "1" ],
+          [ "DNFs", "2" ],
           [ "Sprint Races", "6" ],
           [ "Sprint Points", "1" ],
           [ "Sprint Wins", "0" ],
@@ -2273,14 +2297,14 @@ window.F1DATA = {
           [ "Sprint Top 10s", "3" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "19" ],
+          [ "Grands Prix Entered", "20" ],
           [ "Career Points", "38" ],
           [ "Highest Race Finish", "6 (x1)" ],
           [ "Podiums", "0" ],
-          [ "Highest Grid Position", "7 (x1)" ],
+          [ "Highest Grid Position", "5 (x1)" ],
           [ "Pole Positions", "0" ],
           [ "World Championships", "0" ],
-          [ "DNFs", "2" ]
+          [ "DNFs", "3" ]
         ],
         "photo": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/racingbulls/arvlin01/2026racingbullsarvlin01right.webp",
         "country": "Great Britain",
@@ -2300,13 +2324,13 @@ window.F1DATA = {
         "url": "https://www.formula1.com/en/drivers/franco-colapinto",
         "season": [
           [ "Season Position", "12th" ],
-          [ "Season Points", "27" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "27" ],
+          [ "Season Points", "35" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "35" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
           [ "Grand Prix Poles", "0" ],
-          [ "Grand Prix Top 10s", "8" ],
+          [ "Grand Prix Top 10s", "9" ],
           [ "DHL Fastest Laps", "0" ],
           [ "DNFs", "3" ],
           [ "Sprint Races", "6" ],
@@ -2317,9 +2341,9 @@ window.F1DATA = {
           [ "Sprint Top 10s", "2" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "46" ],
-          [ "Career Points", "32" ],
-          [ "Highest Race Finish", "6 (x1)" ],
+          [ "Grands Prix Entered", "47" ],
+          [ "Career Points", "40" ],
+          [ "Highest Race Finish", "6 (x2)" ],
           [ "Podiums", "0" ],
           [ "Highest Grid Position", "7 (x1)" ],
           [ "Pole Positions", "0" ],
@@ -2345,7 +2369,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "13th" ],
           [ "Season Points", "23" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "19" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
@@ -2361,7 +2385,7 @@ window.F1DATA = {
           [ "Sprint Top 10s", "2" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "47" ],
+          [ "Grands Prix Entered", "48" ],
           [ "Career Points", "71" ],
           [ "Highest Race Finish", "4 (x1)" ],
           [ "Podiums", "0" ],
@@ -2389,7 +2413,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "14th" ],
           [ "Season Points", "14" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "14" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
@@ -2405,7 +2429,7 @@ window.F1DATA = {
           [ "Sprint Top 10s", "1" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "43" ],
+          [ "Grands Prix Entered", "44" ],
           [ "Career Points", "33" ],
           [ "Highest Race Finish", "6 (x1)" ],
           [ "Podiums", "0" ],
@@ -2433,7 +2457,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "15th" ],
           [ "Season Points", "14" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "12" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
@@ -2449,7 +2473,7 @@ window.F1DATA = {
           [ "Sprint Top 10s", "1" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "269" ],
+          [ "Grands Prix Entered", "270" ],
           [ "Career Points", "636" ],
           [ "Highest Race Finish", "3 (x1)" ],
           [ "Podiums", "1" ],
@@ -2475,14 +2499,14 @@ window.F1DATA = {
       "profile": {
         "url": "https://www.formula1.com/en/drivers/carlos-sainz",
         "season": [
-          [ "Season Position", "18th" ],
-          [ "Season Points", "7" ],
-          [ "Grand Prix Races", "20" ],
-          [ "Grand Prix Points", "7" ],
+          [ "Season Position", "16th" ],
+          [ "Season Points", "11" ],
+          [ "Grand Prix Races", "21" ],
+          [ "Grand Prix Points", "11" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
           [ "Grand Prix Poles", "0" ],
-          [ "Grand Prix Top 10s", "4" ],
+          [ "Grand Prix Top 10s", "5" ],
           [ "DHL Fastest Laps", "0" ],
           [ "DNFs", "3" ],
           [ "Sprint Races", "6" ],
@@ -2493,8 +2517,8 @@ window.F1DATA = {
           [ "Sprint Top 10s", "1" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "249" ],
-          [ "Career Points", "1343.5" ],
+          [ "Grands Prix Entered", "250" ],
+          [ "Career Points", "1347.5" ],
           [ "Highest Race Finish", "1 (x4)" ],
           [ "Podiums", "29" ],
           [ "Highest Grid Position", "1 (x6)" ],
@@ -2564,16 +2588,16 @@ window.F1DATA = {
       "profile": {
         "url": "https://www.formula1.com/en/drivers/fernando-alonso",
         "season": [
-          [ "Season Position", "17th" ],
+          [ "Season Position", "18th" ],
           [ "Season Points", "7" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "7" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
           [ "Grand Prix Poles", "0" ],
           [ "Grand Prix Top 10s", "3" ],
           [ "DHL Fastest Laps", "0" ],
-          [ "DNFs", "7" ],
+          [ "DNFs", "8" ],
           [ "Sprint Races", "6" ],
           [ "Sprint Points", "0" ],
           [ "Sprint Wins", "0" ],
@@ -2582,14 +2606,14 @@ window.F1DATA = {
           [ "Sprint Top 10s", "0" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "447" ],
+          [ "Grands Prix Entered", "448" ],
           [ "Career Points", "2400" ],
           [ "Highest Race Finish", "1 (x32)" ],
           [ "Podiums", "106" ],
           [ "Highest Grid Position", "1 (x22)" ],
           [ "Pole Positions", "22" ],
           [ "World Championships", "2" ],
-          [ "DNFs", "95" ]
+          [ "DNFs", "96" ]
         ],
         "photo": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/astonmartin/feralo01/2026astonmartinferalo01right.webp",
         "country": "Spain",
@@ -2610,7 +2634,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "19th" ],
           [ "Season Points", "5" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "5" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
@@ -2656,7 +2680,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "22nd" ],
           [ "Season Points", "0" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "0" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
@@ -2672,7 +2696,7 @@ window.F1DATA = {
           [ "Sprint Top 10s", "0" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "209" ],
+          [ "Grands Prix Entered", "210" ],
           [ "Career Points", "325" ],
           [ "Highest Race Finish", "3 (x3)" ],
           [ "Podiums", "3" ],
@@ -2700,7 +2724,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "23rd" ],
           [ "Season Points", "0" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "0" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
@@ -2716,7 +2740,7 @@ window.F1DATA = {
           [ "Sprint Top 10s", "0" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "265" ],
+          [ "Grands Prix Entered", "266" ],
           [ "Career Points", "1797" ],
           [ "Highest Race Finish", "1 (x10)" ],
           [ "Podiums", "67" ],
@@ -2744,14 +2768,14 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "24th" ],
           [ "Season Points", "0" ],
-          [ "Grand Prix Races", "20" ],
+          [ "Grand Prix Races", "21" ],
           [ "Grand Prix Points", "0" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
           [ "Grand Prix Poles", "0" ],
           [ "Grand Prix Top 10s", "0" ],
           [ "DHL Fastest Laps", "0" ],
-          [ "DNFs", "5" ],
+          [ "DNFs", "6" ],
           [ "Sprint Races", "6" ],
           [ "Sprint Points", "0" ],
           [ "Sprint Wins", "0" ],
@@ -2760,14 +2784,14 @@ window.F1DATA = {
           [ "Sprint Top 10s", "0" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "301" ],
+          [ "Grands Prix Entered", "302" ],
           [ "Career Points", "1638" ],
           [ "Highest Race Finish", "1 (x6)" ],
           [ "Podiums", "39" ],
           [ "Highest Grid Position", "1 (x3)" ],
           [ "Pole Positions", "3" ],
           [ "World Championships", "0" ],
-          [ "DNFs", "48" ]
+          [ "DNFs", "49" ]
         ],
         "photo": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/cadillac/serper01/2026cadillacserper01right.webp",
         "country": "Mexico",
@@ -2788,7 +2812,7 @@ window.F1DATA = {
         "season": [
           [ "Season Position", "25th" ],
           [ "Season Points", "0" ],
-          [ "Grand Prix Races", "1" ],
+          [ "Grand Prix Races", "2" ],
           [ "Grand Prix Points", "0" ],
           [ "Grand Prix Wins", "0" ],
           [ "Grand Prix Podiums", "0" ],
@@ -2804,9 +2828,9 @@ window.F1DATA = {
           [ "Sprint Top 10s", "0" ]
         ],
         "career": [
-          [ "Grands Prix Entered", "1" ],
+          [ "Grands Prix Entered", "2" ],
           [ "Career Points", "0" ],
-          [ "Highest Race Finish", "20 (x1)" ],
+          [ "Highest Race Finish", "16 (x1)" ],
           [ "Podiums", "0" ],
           [ "Highest Grid Position", "11 (x1)" ],
           [ "Pole Positions", "0" ],
