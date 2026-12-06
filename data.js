@@ -1828,6 +1828,32 @@ window.F1DATA = {
         [ "Race", "2026-12-06T13:00:00Z" ]
       ],
       "sprint": false,
+      "results": [
+        { "pos": "1", "id": "max_verstappen", "name": "Max Verstappen", "team": "redbull", "grid": 4, "laps": 58, "time": "1:27:36.635", "pts": 25, "fastestLap": true },
+        { "pos": "2", "id": "piastri", "name": "Oscar Piastri", "team": "mclaren", "grid": 5, "laps": 58, "time": "+1.672s", "pts": 18 },
+        { "pos": "3", "id": "antonelli", "name": "Kimi Antonelli", "team": "mercedes", "grid": 2, "laps": 58, "time": "+2.315s", "pts": 15 },
+        { "pos": "4", "id": "norris", "name": "Lando Norris", "team": "mclaren", "grid": 7, "laps": 58, "time": "+8.790s", "pts": 12 },
+        { "pos": "5", "id": "russell", "name": "George Russell", "team": "mercedes", "grid": 3, "laps": 58, "time": "+9.533s", "pts": 10 },
+        { "pos": "6", "id": "hamilton", "name": "Lewis Hamilton", "team": "ferrari", "grid": 6, "laps": 58, "time": "+15.802s", "pts": 8 },
+        { "pos": "7", "id": "leclerc", "name": "Charles Leclerc", "team": "ferrari", "grid": 8, "laps": 58, "time": "+17.050s", "pts": 6 },
+        { "pos": "8", "id": "hadjar", "name": "Isack Hadjar", "team": "redbull", "grid": 1, "laps": 58, "time": "+23.772s", "pts": 4 },
+        { "pos": "9", "id": "gasly", "name": "Pierre Gasly", "team": "alpine", "grid": 11, "laps": 58, "time": "+1:14.443s", "pts": 2 },
+        { "pos": "10", "id": "bearman", "name": "Oliver Bearman", "team": "haas", "grid": 14, "laps": 58, "time": "+1:23.174s", "pts": 1 },
+        { "pos": "11", "id": "colapinto", "name": "Franco Colapinto", "team": "alpine", "grid": 13, "laps": 58, "time": "+1:25.366s", "pts": 0 },
+        { "pos": "12", "id": "hulkenberg", "name": "Nico Hülkenberg", "team": "audi", "grid": 12, "laps": 58, "time": "+1:26.310s", "pts": 0 },
+        { "pos": "13", "id": "lawson", "name": "Liam Lawson", "team": "racingbulls", "grid": 10, "laps": 58, "time": "+1:26.852s", "pts": 0 },
+        { "pos": "14", "id": "sainz", "name": "Carlos Sainz", "team": "williams", "grid": 15, "laps": 57, "time": "+25.512s", "pts": 0 },
+        { "pos": "15", "id": "rafael_camara", "name": "Rafael Camara", "team": "haas", "grid": 18, "laps": 57, "time": "+27.573s", "pts": 0 },
+        { "pos": "16", "id": "alonso", "name": "Fernando Alonso", "team": "astonmartin", "grid": 19, "laps": 57, "time": "+28.556s", "pts": 0 },
+        { "pos": "17", "id": "albon", "name": "Alexander Albon", "team": "williams", "grid": 17, "laps": 57, "time": "+29.295s", "pts": 0 },
+        { "pos": "18", "id": "stroll", "name": "Lance Stroll", "team": "astonmartin", "grid": 20, "laps": 57, "time": "+47.508s", "pts": 0 },
+        { "pos": "19", "id": "perez", "name": "Sergio Pérez", "team": "cadillac", "grid": 22, "laps": 56, "time": "+11.733s", "pts": 0 },
+        { "pos": "NC", "id": "bortoleto", "name": "Gabriel Bortoleto", "team": "audi", "grid": 16, "laps": 36, "time": "DNF", "pts": 0 },
+        { "pos": "NC", "id": "bottas", "name": "Valtteri Bottas", "team": "cadillac", "grid": 21, "laps": 23, "time": "DNF", "pts": 0 },
+        { "pos": "NC", "id": "arvid_lindblad", "name": "Arvid Lindblad", "team": "racingbulls", "grid": 9, "laps": 0, "time": "DNF", "pts": 0 }
+      ],
+      "winner": "Max Verstappen",
+      "team": "redbull",
       "qualifying": [
         { "pos": "1", "id": "hadjar", "name": "Isack Hadjar", "team": "redbull", "q1": "1:24.544", "q2": "1:24.110", "q3": "1:23.956" },
         { "pos": "2", "id": "antonelli", "name": "Kimi Antonelli", "team": "mercedes", "q1": "1:25.142", "q2": "1:24.692", "q3": "1:24.073" },
@@ -1852,6 +1878,7 @@ window.F1DATA = {
         { "pos": "21", "id": "bottas", "name": "Valtteri Bottas", "team": "cadillac", "q1": "1:26.851" },
         { "pos": "22", "id": "perez", "name": "Sergio Pérez", "team": "cadillac", "q1": "1:26.994" }
       ],
+      "yt": "gYVEQWkpIMA",
       "track": {
         "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates",
         "map": "https://media.formula1.com/image/upload/c_fit,h_704/q_auto/v1740000001/common/f1/2026/track/2026trackyasmarinacircuitdetailed.webp",
@@ -1866,13 +1893,13 @@ window.F1DATA = {
     }
   ],
   "teams": [
-    { "key": "mercedes", "name": "Mercedes", "pts": 709, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp" },
-    { "key": "ferrari", "name": "Ferrari", "pts": 531, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp" },
-    { "key": "redbull", "name": "Red Bull Racing", "pts": 456, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp" },
-    { "key": "mclaren", "name": "McLaren", "pts": 456, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp" },
+    { "key": "mercedes", "name": "Mercedes", "pts": 734, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp" },
+    { "key": "ferrari", "name": "Ferrari", "pts": 545, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp" },
+    { "key": "mclaren", "name": "McLaren", "pts": 486, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp" },
+    { "key": "redbull", "name": "Red Bull Racing", "pts": 485, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp" },
     { "key": "racingbulls", "name": "Racing Bulls", "pts": 116, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp" },
-    { "key": "alpine", "name": "Alpine", "pts": 87, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp" },
-    { "key": "haas", "name": "Haas F1 Team", "pts": 31, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/haasf1team/2026haasf1teamcarright.webp" },
+    { "key": "alpine", "name": "Alpine", "pts": 89, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp" },
+    { "key": "haas", "name": "Haas F1 Team", "pts": 32, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/haasf1team/2026haasf1teamcarright.webp" },
     { "key": "audi", "name": "Audi", "pts": 29, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/audi/2026audicarright.webp" },
     { "key": "williams", "name": "Williams", "pts": 16, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/williams/2026williamscarright.webp" },
     { "key": "astonmartin", "name": "Aston Martin", "pts": 7, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/astonmartin/2026astonmartincarright.webp" },
@@ -1886,7 +1913,7 @@ window.F1DATA = {
       "nat": "ITA",
       "nationality": "Italian",
       "team": "mercedes",
-      "pts": 427,
+      "pts": 442,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/kimi-antonelli",
         "season": [
@@ -1930,7 +1957,7 @@ window.F1DATA = {
       "nat": "NED",
       "nationality": "Dutch",
       "team": "redbull",
-      "pts": 316,
+      "pts": 341,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/max-verstappen",
         "season": [
@@ -1974,7 +2001,7 @@ window.F1DATA = {
       "nat": "GBR",
       "nationality": "British",
       "team": "mercedes",
-      "pts": 282,
+      "pts": 292,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/george-russell",
         "season": [
@@ -2012,57 +2039,13 @@ window.F1DATA = {
       }
     },
     {
-      "id": "hamilton",
-      "name": "Lewis Hamilton",
-      "number": "44",
-      "nat": "GBR",
-      "nationality": "British",
-      "team": "ferrari",
-      "pts": 275,
-      "profile": {
-        "url": "https://www.formula1.com/en/drivers/lewis-hamilton",
-        "season": [
-          [ "Season Position", "4th" ],
-          [ "Season Points", "275" ],
-          [ "Grand Prix Races", "22" ],
-          [ "Grand Prix Points", "248" ],
-          [ "Grand Prix Wins", "1" ],
-          [ "Grand Prix Podiums", "7" ],
-          [ "Grand Prix Poles", "1" ],
-          [ "Grand Prix Top 10s", "21" ],
-          [ "DHL Fastest Laps", "2" ],
-          [ "DNFs", "1" ],
-          [ "Sprint Races", "6" ],
-          [ "Sprint Points", "27" ],
-          [ "Sprint Wins", "0" ],
-          [ "Sprint Podiums", "3" ],
-          [ "Sprint Poles", "1" ],
-          [ "Sprint Top 10s", "6" ]
-        ],
-        "career": [
-          [ "Grands Prix Entered", "402" ],
-          [ "Career Points", "5293.5" ],
-          [ "Highest Race Finish", "1 (x106)" ],
-          [ "Podiums", "209" ],
-          [ "Highest Grid Position", "1 (x105)" ],
-          [ "Pole Positions", "105" ],
-          [ "World Championships", "7" ],
-          [ "DNFs", "35" ]
-        ],
-        "photo": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
-        "country": "Great Britain",
-        "dob": "07/01/1985",
-        "birthplace": "Stevenage, England"
-      }
-    },
-    {
       "id": "norris",
       "name": "Lando Norris",
       "number": "1",
       "nat": "GBR",
       "nationality": "British",
       "team": "mclaren",
-      "pts": 274,
+      "pts": 286,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/lando-norris",
         "season": [
@@ -2100,13 +2083,57 @@ window.F1DATA = {
       }
     },
     {
+      "id": "hamilton",
+      "name": "Lewis Hamilton",
+      "number": "44",
+      "nat": "GBR",
+      "nationality": "British",
+      "team": "ferrari",
+      "pts": 283,
+      "profile": {
+        "url": "https://www.formula1.com/en/drivers/lewis-hamilton",
+        "season": [
+          [ "Season Position", "4th" ],
+          [ "Season Points", "275" ],
+          [ "Grand Prix Races", "22" ],
+          [ "Grand Prix Points", "248" ],
+          [ "Grand Prix Wins", "1" ],
+          [ "Grand Prix Podiums", "7" ],
+          [ "Grand Prix Poles", "1" ],
+          [ "Grand Prix Top 10s", "21" ],
+          [ "DHL Fastest Laps", "2" ],
+          [ "DNFs", "1" ],
+          [ "Sprint Races", "6" ],
+          [ "Sprint Points", "27" ],
+          [ "Sprint Wins", "0" ],
+          [ "Sprint Podiums", "3" ],
+          [ "Sprint Poles", "1" ],
+          [ "Sprint Top 10s", "6" ]
+        ],
+        "career": [
+          [ "Grands Prix Entered", "402" ],
+          [ "Career Points", "5293.5" ],
+          [ "Highest Race Finish", "1 (x106)" ],
+          [ "Podiums", "209" ],
+          [ "Highest Grid Position", "1 (x105)" ],
+          [ "Pole Positions", "105" ],
+          [ "World Championships", "7" ],
+          [ "DNFs", "35" ]
+        ],
+        "photo": "https://media.formula1.com/image/upload/c_fill,w_720/q_auto/v1740000001/common/f1/2026/ferrari/lewham01/2026ferrarilewham01right.webp",
+        "country": "Great Britain",
+        "dob": "07/01/1985",
+        "birthplace": "Stevenage, England"
+      }
+    },
+    {
       "id": "leclerc",
       "name": "Charles Leclerc",
       "number": "16",
       "nat": "MON",
       "nationality": "Monegasque",
       "team": "ferrari",
-      "pts": 256,
+      "pts": 262,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/charles-leclerc",
         "season": [
@@ -2150,7 +2177,7 @@ window.F1DATA = {
       "nat": "AUS",
       "nationality": "Australian",
       "team": "mclaren",
-      "pts": 182,
+      "pts": 200,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/oscar-piastri",
         "season": [
@@ -2194,7 +2221,7 @@ window.F1DATA = {
       "nat": "FRA",
       "nationality": "French",
       "team": "redbull",
-      "pts": 126,
+      "pts": 130,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/isack-hadjar",
         "season": [
@@ -2282,7 +2309,7 @@ window.F1DATA = {
       "nat": "FRA",
       "nationality": "French",
       "team": "alpine",
-      "pts": 52,
+      "pts": 54,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/pierre-gasly",
         "season": [
@@ -2414,7 +2441,7 @@ window.F1DATA = {
       "nat": "GBR",
       "nationality": "British",
       "team": "haas",
-      "pts": 23,
+      "pts": 24,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/oliver-bearman",
         "season": [
