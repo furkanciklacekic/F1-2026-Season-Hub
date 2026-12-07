@@ -1832,8 +1832,8 @@ window.F1DATA = {
         { "pos": "1", "id": "max_verstappen", "name": "Max Verstappen", "team": "redbull", "grid": 4, "laps": 58, "time": "1:27:36.635", "pts": 25, "fastestLap": true },
         { "pos": "2", "id": "piastri", "name": "Oscar Piastri", "team": "mclaren", "grid": 5, "laps": 58, "time": "+1.672s", "pts": 18 },
         { "pos": "3", "id": "antonelli", "name": "Kimi Antonelli", "team": "mercedes", "grid": 2, "laps": 58, "time": "+2.315s", "pts": 15 },
-        { "pos": "4", "id": "norris", "name": "Lando Norris", "team": "mclaren", "grid": 7, "laps": 58, "time": "+8.790s", "pts": 12 },
-        { "pos": "5", "id": "russell", "name": "George Russell", "team": "mercedes", "grid": 3, "laps": 58, "time": "+9.533s", "pts": 10 },
+        { "pos": "4", "id": "russell", "name": "George Russell", "team": "mercedes", "grid": 3, "laps": 58, "time": "+9.533s", "pts": 12 },
+        { "pos": "5", "id": "norris", "name": "Lando Norris", "team": "mclaren", "grid": 7, "laps": 58, "time": "+13.790s", "pts": 10 },
         { "pos": "6", "id": "hamilton", "name": "Lewis Hamilton", "team": "ferrari", "grid": 6, "laps": 58, "time": "+15.802s", "pts": 8 },
         { "pos": "7", "id": "leclerc", "name": "Charles Leclerc", "team": "ferrari", "grid": 8, "laps": 58, "time": "+17.050s", "pts": 6 },
         { "pos": "8", "id": "hadjar", "name": "Isack Hadjar", "team": "redbull", "grid": 1, "laps": 58, "time": "+23.772s", "pts": 4 },
@@ -1893,10 +1893,10 @@ window.F1DATA = {
     }
   ],
   "teams": [
-    { "key": "mercedes", "name": "Mercedes", "pts": 734, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp" },
+    { "key": "mercedes", "name": "Mercedes", "pts": 736, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mercedes/2026mercedescarright.webp" },
     { "key": "ferrari", "name": "Ferrari", "pts": 545, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/ferrari/2026ferraricarright.webp" },
-    { "key": "mclaren", "name": "McLaren", "pts": 486, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp" },
     { "key": "redbull", "name": "Red Bull Racing", "pts": 485, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/redbullracing/2026redbullracingcarright.webp" },
+    { "key": "mclaren", "name": "McLaren", "pts": 484, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/mclaren/2026mclarencarright.webp" },
     { "key": "racingbulls", "name": "Racing Bulls", "pts": 116, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/racingbulls/2026racingbullscarright.webp" },
     { "key": "alpine", "name": "Alpine", "pts": 89, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/alpine/2026alpinecarright.webp" },
     { "key": "haas", "name": "Haas F1 Team", "pts": 32, "car": "https://media.formula1.com/image/upload/c_lfill,h_224/q_auto/d_common:f1:2026:fallback:car:2026fallbackcarright.webp/v1740000001/common/f1/2026/haasf1team/2026haasf1teamcarright.webp" },
@@ -2001,7 +2001,7 @@ window.F1DATA = {
       "nat": "GBR",
       "nationality": "British",
       "team": "mercedes",
-      "pts": 292,
+      "pts": 294,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/george-russell",
         "season": [
@@ -2045,7 +2045,7 @@ window.F1DATA = {
       "nat": "GBR",
       "nationality": "British",
       "team": "mclaren",
-      "pts": 286,
+      "pts": 284,
       "profile": {
         "url": "https://www.formula1.com/en/drivers/lando-norris",
         "season": [
